@@ -175,6 +175,13 @@
     <string name="reader_style_two_line_names">أسماء من سطرين</string>
     <string name="reader_style_unread_dot">نقطة غير مقروءة</string>
     <string name="reader_style_larger_lede">مقدمة أكبر</string>
+    <string name="reader_style_customize_header">تخصيص الترويسة</string>
+    <string name="reader_style_customize_story">تخصيص القصة</string>
+    <string name="reader_style_header_pad">هامش الترويسة</string>
+    <string name="reader_style_line_space">تباعد الأسطر</string>
+    <string name="reader_style_snug">متقارب</string>
+    <string name="reader_style_normal">عادي</string>
+    <string name="reader_style_loose">متباعد</string>
     <string name="reader_style_sticky_bar">شريط ثابت</string>
     <string name="reader_style_caps">أحرف كبيرة</string>
     <string name="reader_style_width">العرض</string>

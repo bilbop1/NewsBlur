@@ -483,6 +483,8 @@
 "Custom feed title" = "Custom feed title";
 "Custom server" = "Custom server";
 "Customize" = "Customize";
+"Customize Header" = "Customize Header";
+"Customize Story" = "Customize Story";
 "Customize actions…" = "Customize actions…";
 "Customize auto-read by site or folder" = "Customize auto-read by site or folder";
 "Cycling" = "Cycling";
@@ -756,6 +758,7 @@
 "Grid Height" = "Grid Height";
 "Grid styles" = "Grid styles";
 "Hairline rule" = "Hairline rule";
+"Header pad" = "Header pad";
 "Headlines" = "Headlines";
 "Height" = "Height";
 "Hero + pairs" = "Hero + pairs";
@@ -893,6 +896,7 @@
 "Light tint" = "Light tint";
 "Like" = "Like";
 "Like beats any number of dislikes:" = "Like beats any number of dislikes:";
+"Line space" = "Line space";
 "Linen" = "Linen";
 "List" = "List";
 "List style" = "List style";
@@ -945,6 +949,7 @@
 "Long reads for later" = "Long reads for later";
 "Longer articles worth setting time aside for" = "Longer articles worth setting time aside for";
 "Lookbook" = "Lookbook";
+"Loose" = "Loose";
 "Lower music while voice speaks" = "Lower music while voice speaks";
 "Magazine" = "Magazine";
 "Magazine styles" = "Magazine styles";
@@ -1623,6 +1628,7 @@
 "Small Right" = "Small Right";
 "Small [text size]" = "Small";
 "Smoked glass" = "Smoked glass";
+"Snug" = "Snug";
 "Soft" = "Soft";
 "Soft tiles" = "Soft tiles";
 "Soft tint" = "Soft tint";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "Text from last hour";
 "Text from yesterday" = "Text from yesterday";
 "Text only" = "Text only";
+"Text size" = "Text size";
 "Text view" = "Text view";
 "Text view conveniently extracts the story" = "Text view conveniently extracts the story";
 "Texture" = "Texture";

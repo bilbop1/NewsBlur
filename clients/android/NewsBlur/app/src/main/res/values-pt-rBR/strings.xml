@@ -175,6 +175,13 @@
     <string name="reader_style_two_line_names">Nomes em duas linhas</string>
     <string name="reader_style_unread_dot">Ponto de artigos não lidos</string>
     <string name="reader_style_larger_lede">Introdução maior</string>
+    <string name="reader_style_customize_header">Personalizar cabeçalho</string>
+    <string name="reader_style_customize_story">Personalizar artigo</string>
+    <string name="reader_style_header_pad">Espaçamento do cabeçalho</string>
+    <string name="reader_style_line_space">Espaçamento entre linhas</string>
+    <string name="reader_style_snug">Compacto</string>
+    <string name="reader_style_normal">Normal</string>
+    <string name="reader_style_loose">Solto</string>
     <string name="reader_style_sticky_bar">Barra fixa</string>
     <string name="reader_style_caps">Maiúsculas</string>
     <string name="reader_style_width">Largura</string>

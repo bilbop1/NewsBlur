@@ -3208,6 +3208,12 @@ msgstr "סמל מותאם אישית"
 msgid "Customize"
 msgstr "התאמה אישית"
 
+msgid "Customize Header"
+msgstr "התאמה אישית של הכותרת"
+
+msgid "Customize Story"
+msgstr "התאמה אישית של כתבה"
+
 msgid "Customize auto-read by site or folder"
 msgstr "התאימו אישית קריאה אוטומטית לפי אתר או תיקייה"
 
@@ -5086,6 +5092,9 @@ msgstr "תצוגה מקדימה של תמונה"
 
 msgid "Image prompt"
 msgstr "הנחיה לתמונה"
+
+msgid "Image size"
+msgstr "גודל תמונה"
 
 msgid "Images"
 msgstr "תמונות"

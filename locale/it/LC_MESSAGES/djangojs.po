@@ -3242,6 +3242,12 @@ msgstr "Icona personalizzata"
 msgid "Customize"
 msgstr "Personalizza"
 
+msgid "Customize Header"
+msgstr "Personalizza intestazione"
+
+msgid "Customize Story"
+msgstr "Personalizza articolo"
+
 msgid "Customize auto-read by site or folder"
 msgstr "Personalizza la lettura automatica per sito o cartella"
 
@@ -5143,6 +5149,9 @@ msgstr "Anteprima immagine"
 
 msgid "Image prompt"
 msgstr "Prompt per l'immagine"
+
+msgid "Image size"
+msgstr "Dimensione immagine"
 
 msgid "Images"
 msgstr "Immagini"

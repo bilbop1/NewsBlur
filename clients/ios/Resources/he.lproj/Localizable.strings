@@ -483,6 +483,8 @@
 "Custom feed title" = "כותרת פיד מותאמת אישית";
 "Custom server" = "שרת מותאם אישית";
 "Customize" = "התאמה אישית";
+"Customize Header" = "התאמה אישית של הכותרת";
+"Customize Story" = "התאמה אישית של כתבה";
 "Customize actions…" = "התאמה אישית של פעולות…";
 "Customize auto-read by site or folder" = "התאמה אישית של סימון אוטומטי כנקרא לפי אתר או תיקייה";
 "Cycling" = "רכיבה על אופניים";
@@ -756,6 +758,7 @@
 "Grid Height" = "גובה הרשת";
 "Grid styles" = "סגנונות רשת";
 "Hairline rule" = "קו דקיק";
+"Header pad" = "ריווח הכותרת";
 "Headlines" = "כותרות";
 "Height" = "גובה";
 "Hero + pairs" = "ראשי + זוגות";
@@ -893,6 +896,7 @@
 "Light tint" = "גוון בהיר";
 "Like" = "אהבתי";
 "Like beats any number of dislikes:" = "לייק גובר על כל מספר של דיסלייקים:";
+"Line space" = "ריווח בין שורות";
 "Linen" = "פשתן";
 "List" = "רשימה";
 "List style" = "סגנון רשימה";
@@ -945,6 +949,7 @@
 "Long reads for later" = "כתבות ארוכות לקריאה מאוחר יותר";
 "Longer articles worth setting time aside for" = "כתבות ארוכות שכדאי לפנות להן זמן";
 "Lookbook" = "אלבום השראה";
+"Loose" = "רופף";
 "Lower music while voice speaks" = "הנמכת המוזיקה בזמן שהקריינות מדברת";
 "Magazine" = "מגזין";
 "Magazine styles" = "סגנונות מגזין";
@@ -1623,6 +1628,7 @@
 "Small Right" = "קטן מימין";
 "Small [text size]" = "קטן";
 "Smoked glass" = "זכוכית מעושנת";
+"Snug" = "צמוד";
 "Soft" = "רך";
 "Soft tiles" = "אריחים רכים";
 "Soft tint" = "גוון עדין";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "טקסט מהשעה האחרונה";
 "Text from yesterday" = "טקסט מאתמול";
 "Text only" = "טקסט בלבד";
+"Text size" = "גודל טקסט";
 "Text view" = "תצוגת טקסט";
 "Text view conveniently extracts the story" = "תצוגת הטקסט מחלצת את הכתבה בנוחות";
 "Texture" = "מרקם";

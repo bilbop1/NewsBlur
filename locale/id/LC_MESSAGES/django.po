@@ -8911,6 +8911,8 @@ msgid ""
 "NewsBlur is an independent, open source personal news reader built by Samuel Clay since 2009. Meet the "
 "team, read the story so far and see what it's built with."
 msgstr ""
+"NewsBlur adalah pembaca berita pribadi sumber terbuka independen yang dikembangkan Samuel Clay sejak 2009. "
+"Kenali timnya, baca perjalanan sejauh ini, dan lihat teknologi yang digunakan."
 
 msgid ""
 "NewsBlur is an independent, open source personal news reader founded in 2009 by Samuel Clay. Built for "

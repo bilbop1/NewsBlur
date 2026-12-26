@@ -3380,6 +3380,12 @@ msgstr "Власна піктограма"
 msgid "Customize"
 msgstr "Налаштувати"
 
+msgid "Customize Header"
+msgstr "Налаштувати заголовок"
+
+msgid "Customize Story"
+msgstr "Налаштувати статтю"
+
 msgid "Customize auto-read by site or folder"
 msgstr "Налаштування автоматичного позначення прочитаним для сайтів або папок"
 
@@ -5289,6 +5295,9 @@ msgstr "Попередній перегляд зображення"
 
 msgid "Image prompt"
 msgstr "Запит для зображення"
+
+msgid "Image size"
+msgstr "Розмір зображення"
 
 msgid "Images"
 msgstr "Зображення"

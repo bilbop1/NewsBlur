@@ -3230,6 +3230,12 @@ msgstr "Aangepast pictogram"
 msgid "Customize"
 msgstr "Aanpassen"
 
+msgid "Customize Header"
+msgstr "Koptekst aanpassen"
+
+msgid "Customize Story"
+msgstr "Artikel aanpassen"
+
 msgid "Customize auto-read by site or folder"
 msgstr "Automatisch als gelezen markeren per site of map aanpassen"
 
@@ -5127,6 +5133,9 @@ msgstr "Afbeeldingsvoorbeeld"
 
 msgid "Image prompt"
 msgstr "Afbeeldingsprompt"
+
+msgid "Image size"
+msgstr "Afbeeldingsgrootte"
 
 msgid "Images"
 msgstr "Afbeeldingen"

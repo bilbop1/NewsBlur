@@ -483,6 +483,8 @@
 "Custom feed title" = "Judul feed kustom";
 "Custom server" = "Server khusus";
 "Customize" = "Sesuaikan";
+"Customize Header" = "Sesuaikan Header";
+"Customize Story" = "Sesuaikan Artikel";
 "Customize actions…" = "Sesuaikan tindakan…";
 "Customize auto-read by site or folder" = "Sesuaikan tandai otomatis sebagai telah dibaca per situs atau folder";
 "Cycling" = "Bersepeda";
@@ -756,6 +758,7 @@
 "Grid Height" = "Tinggi Kisi";
 "Grid styles" = "Gaya kisi";
 "Hairline rule" = "Garis tipis";
+"Header pad" = "Jarak Header";
 "Headlines" = "Judul berita";
 "Height" = "Tinggi";
 "Hero + pairs" = "Hero + pasangan";
@@ -893,6 +896,7 @@
 "Light tint" = "Warna lembut";
 "Like" = "Suka";
 "Like beats any number of dislikes:" = "Satu suka mengalahkan berapa pun jumlah tidak suka:";
+"Line space" = "Jarak Baris";
 "Linen" = "Linen";
 "List" = "Daftar";
 "List style" = "Gaya daftar";
@@ -945,6 +949,7 @@
 "Long reads for later" = "Bacaan panjang untuk nanti";
 "Longer articles worth setting time aside for" = "Artikel panjang yang layak diluangkan waktu untuk membacanya";
 "Lookbook" = "Buku Gaya";
+"Loose" = "Renggang";
 "Lower music while voice speaks" = "Kecilkan volume musik saat suara berbicara";
 "Magazine" = "Majalah";
 "Magazine styles" = "Gaya majalah";
@@ -1623,6 +1628,7 @@
 "Small Right" = "Kanan Kecil";
 "Small [text size]" = "Kecil";
 "Smoked glass" = "Kaca asap";
+"Snug" = "Rapat";
 "Soft" = "Lembut";
 "Soft tiles" = "Ubin lembut";
 "Soft tint" = "Warna lembut";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "Teks dari satu jam terakhir";
 "Text from yesterday" = "Teks dari kemarin";
 "Text only" = "Teks saja";
+"Text size" = "Ukuran Teks";
 "Text view" = "Tampilan teks";
 "Text view conveniently extracts the story" = "Tampilan Teks mengekstrak isi artikel dengan praktis";
 "Texture" = "Tekstur";

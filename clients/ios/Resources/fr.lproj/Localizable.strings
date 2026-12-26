@@ -483,6 +483,8 @@
 "Custom feed title" = "Titre du flux personnalisé";
 "Custom server" = "Serveur personnalisé";
 "Customize" = "Personnaliser";
+"Customize Header" = "Personnaliser l’en-tête";
+"Customize Story" = "Personnaliser l’article";
 "Customize actions…" = "Personnaliser les actions…";
 "Customize auto-read by site or folder" = "Personnaliser le marquage automatique comme lu par site ou dossier";
 "Cycling" = "Cyclisme";
@@ -756,6 +758,7 @@
 "Grid Height" = "Hauteur de la grille";
 "Grid styles" = "Styles de grille";
 "Hairline rule" = "Trait fin";
+"Header pad" = "Marge de l’en-tête";
 "Headlines" = "Titres";
 "Height" = "Hauteur";
 "Hero + pairs" = "À la une + paires";
@@ -893,6 +896,7 @@
 "Light tint" = "Teinte légère";
 "Like" = "J’aime";
 "Like beats any number of dislikes:" = "Un « J’aime » l’emporte sur n’importe quel nombre de « Je n’aime pas » :";
+"Line space" = "Interligne";
 "Linen" = "Lin";
 "List" = "Liste";
 "List style" = "Style de liste";
@@ -945,6 +949,7 @@
 "Long reads for later" = "Lectures longues pour plus tard";
 "Longer articles worth setting time aside for" = "Des articles plus longs qui méritent qu’on leur consacre du temps";
 "Lookbook" = "Lookbook";
+"Loose" = "Aéré";
 "Lower music while voice speaks" = "Baisser le volume de la musique pendant que la voix parle";
 "Magazine" = "Magazine";
 "Magazine styles" = "Styles magazine";
@@ -1623,6 +1628,7 @@
 "Small Right" = "Petit à droite";
 "Small [text size]" = "Petit";
 "Smoked glass" = "Verre fumé";
+"Snug" = "Rapproché";
 "Soft" = "Doux";
 "Soft tiles" = "Tuiles douces";
 "Soft tint" = "Teinte douce";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "Texte de la dernière heure";
 "Text from yesterday" = "Texte d’hier";
 "Text only" = "Texte uniquement";
+"Text size" = "Taille du texte";
 "Text view" = "Vue texte";
 "Text view conveniently extracts the story" = "La vue texte extrait facilement l’article";
 "Texture" = "Texture";

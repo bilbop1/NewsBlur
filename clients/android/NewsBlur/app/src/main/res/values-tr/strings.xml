@@ -175,6 +175,13 @@
     <string name="reader_style_two_line_names">İki satırlı adlar</string>
     <string name="reader_style_unread_dot">Okunmamış noktası</string>
     <string name="reader_style_larger_lede">Daha büyük giriş metni</string>
+    <string name="reader_style_customize_header">Üst Bilgiyi Özelleştir</string>
+    <string name="reader_style_customize_story">Haberi Özelleştir</string>
+    <string name="reader_style_header_pad">Üstbilgi boşluğu</string>
+    <string name="reader_style_line_space">Satır aralığı</string>
+    <string name="reader_style_snug">Sıkı</string>
+    <string name="reader_style_normal">Normal</string>
+    <string name="reader_style_loose">Gevşek</string>
     <string name="reader_style_sticky_bar">Sabit çubuk</string>
     <string name="reader_style_caps">Büyük harfler</string>
     <string name="reader_style_width">Genişlik</string>

@@ -3781,6 +3781,12 @@ msgstr "أيقونة مخصصة"
 msgid "Customize"
 msgstr "تخصيص"
 
+msgid "Customize Header"
+msgstr "تخصيص الترويسة"
+
+msgid "Customize Story"
+msgstr "تخصيص القصة"
+
 msgid "Customize auto-read by site or folder"
 msgstr "تخصيص القراءة التلقائية حسب الموقع أو المجلد"
 
@@ -5695,6 +5701,9 @@ msgstr "معاينة الصورة"
 
 msgid "Image prompt"
 msgstr "موجّه الصورة"
+
+msgid "Image size"
+msgstr "حجم الصورة"
 
 msgid "Images"
 msgstr "الصور"

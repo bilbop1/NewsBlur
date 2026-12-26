@@ -3043,6 +3043,12 @@ msgstr "自訂圖示"
 msgid "Customize"
 msgstr "自訂"
 
+msgid "Customize Header"
+msgstr "自訂標題"
+
+msgid "Customize Story"
+msgstr "自訂文章"
+
 msgid "Customize auto-read by site or folder"
 msgstr "依網站或資料夾自訂自動標記為已讀"
 
@@ -4895,6 +4901,9 @@ msgstr "圖片預覽"
 
 msgid "Image prompt"
 msgstr "圖片提示"
+
+msgid "Image size"
+msgstr "圖片大小"
 
 msgid "Images"
 msgstr "圖片"

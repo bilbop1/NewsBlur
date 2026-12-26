@@ -3043,6 +3043,12 @@ msgstr "カスタムアイコン"
 msgid "Customize"
 msgstr "カスタマイズ"
 
+msgid "Customize Header"
+msgstr "ヘッダーをカスタマイズ"
+
+msgid "Customize Story"
+msgstr "記事をカスタマイズ"
+
 msgid "Customize auto-read by site or folder"
 msgstr "サイトまたはフォルダーごとに自動既読をカスタマイズ"
 
@@ -4895,6 +4901,9 @@ msgstr "画像プレビュー"
 
 msgid "Image prompt"
 msgstr "画像プロンプト"
+
+msgid "Image size"
+msgstr "画像サイズ"
 
 msgid "Images"
 msgstr "画像"

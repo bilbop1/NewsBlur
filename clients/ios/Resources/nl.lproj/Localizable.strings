@@ -483,6 +483,8 @@
 "Custom feed title" = "Aangepaste feedtitel";
 "Custom server" = "Aangepaste server";
 "Customize" = "Aanpassen";
+"Customize Header" = "Kop aanpassen";
+"Customize Story" = "Artikel aanpassen";
 "Customize actions…" = "Acties aanpassen…";
 "Customize auto-read by site or folder" = "Automatisch als gelezen markeren per site of map aanpassen";
 "Cycling" = "Fietsen";
@@ -756,6 +758,7 @@
 "Grid Height" = "Rasterhoogte";
 "Grid styles" = "Rasterstijlen";
 "Hairline rule" = "Dunne lijn";
+"Header pad" = "Ruimte boven de kop";
 "Headlines" = "Koppen";
 "Height" = "Hoogte";
 "Hero + pairs" = "Uitgelicht + duo’s";
@@ -893,6 +896,7 @@
 "Light tint" = "Lichte tint";
 "Like" = "Vind ik leuk";
 "Like beats any number of dislikes:" = "Een like weegt zwaarder dan hoeveel dislikes dan ook:";
+"Line space" = "Regelafstand";
 "Linen" = "Linnen";
 "List" = "Lijst";
 "List style" = "Lijststijl";
@@ -945,6 +949,7 @@
 "Long reads for later" = "Lange artikelen voor later";
 "Longer articles worth setting time aside for" = "Langere artikelen die het waard zijn om tijd voor vrij te maken";
 "Lookbook" = "Lookbook";
+"Loose" = "Ruim";
 "Lower music while voice speaks" = "Muziek zachter zetten wanneer de stem spreekt";
 "Magazine" = "Tijdschrift";
 "Magazine styles" = "Tijdschriftstijlen";
@@ -1623,6 +1628,7 @@
 "Small Right" = "Klein rechts";
 "Small [text size]" = "Klein";
 "Smoked glass" = "Rookglas";
+"Snug" = "Compact";
 "Soft" = "Zacht";
 "Soft tiles" = "Zachte tegels";
 "Soft tint" = "Zachte tint";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "Tekst van het afgelopen uur";
 "Text from yesterday" = "Tekst van gisteren";
 "Text only" = "Alleen tekst";
+"Text size" = "Tekengrootte";
 "Text view" = "Tekstweergave";
 "Text view conveniently extracts the story" = "De tekstweergave haalt het artikel handig op";
 "Texture" = "Textuur";

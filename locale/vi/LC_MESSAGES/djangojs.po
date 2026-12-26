@@ -3087,6 +3087,12 @@ msgstr "Biểu tượng tùy chỉnh"
 msgid "Customize"
 msgstr "Tùy chỉnh"
 
+msgid "Customize Header"
+msgstr "Tùy chỉnh tiêu đề"
+
+msgid "Customize Story"
+msgstr "Tùy chỉnh bài viết"
+
 msgid "Customize auto-read by site or folder"
 msgstr "Tùy chỉnh việc tự động đánh dấu đã đọc theo trang web hoặc thư mục"
 
@@ -4970,6 +4976,9 @@ msgstr "Xem trước hình ảnh"
 
 msgid "Image prompt"
 msgstr "Lời nhắc về hình ảnh"
+
+msgid "Image size"
+msgstr "Kích thước ảnh"
 
 msgid "Images"
 msgstr "Hình ảnh"

@@ -175,6 +175,13 @@
     <string name="reader_style_two_line_names">ชื่อสองบรรทัด</string>
     <string name="reader_style_unread_dot">จุดแสดงสถานะยังไม่อ่าน</string>
     <string name="reader_style_larger_lede">บทนำขนาดใหญ่ขึ้น</string>
+    <string name="reader_style_customize_header">ปรับแต่งส่วนหัว</string>
+    <string name="reader_style_customize_story">ปรับแต่งบทความ</string>
+    <string name="reader_style_header_pad">ระยะขอบส่วนหัว</string>
+    <string name="reader_style_line_space">ระยะห่างระหว่างบรรทัด</string>
+    <string name="reader_style_snug">กระชับ</string>
+    <string name="reader_style_normal">ปกติ</string>
+    <string name="reader_style_loose">หลวม</string>
     <string name="reader_style_sticky_bar">แถบติดด้านบน</string>
     <string name="reader_style_caps">ตัวพิมพ์ใหญ่</string>
     <string name="reader_style_width">ความกว้าง</string>

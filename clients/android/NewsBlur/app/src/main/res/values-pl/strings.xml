@@ -175,6 +175,13 @@
     <string name="reader_style_two_line_names">Nazwy w dwóch wierszach</string>
     <string name="reader_style_unread_dot">Kropka nieprzeczytanych</string>
     <string name="reader_style_larger_lede">Większy wstęp</string>
+    <string name="reader_style_customize_header">Dostosuj nagłówek</string>
+    <string name="reader_style_customize_story">Dostosuj artykuł</string>
+    <string name="reader_style_header_pad">Odstęp nagłówka</string>
+    <string name="reader_style_line_space">Odstęp między wierszami</string>
+    <string name="reader_style_snug">Zwarty</string>
+    <string name="reader_style_normal">Normalny</string>
+    <string name="reader_style_loose">Luźny</string>
     <string name="reader_style_sticky_bar">Przyklejony pasek</string>
     <string name="reader_style_caps">Wielkie litery</string>
     <string name="reader_style_width">Szerokość</string>

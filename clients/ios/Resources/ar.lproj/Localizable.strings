@@ -483,6 +483,8 @@
 "Custom feed title" = "عنوان خلاصة مخصّص";
 "Custom server" = "خادم مخصص";
 "Customize" = "تخصيص";
+"Customize Header" = "تخصيص الترويسة";
+"Customize Story" = "تخصيص القصة";
 "Customize actions…" = "تخصيص الإجراءات…";
 "Customize auto-read by site or folder" = "تخصيص وضع علامة «مقروءة» تلقائيًا حسب الموقع أو المجلد";
 "Cycling" = "ركوب الدراجات";
@@ -756,6 +758,7 @@
 "Grid Height" = "ارتفاع الشبكة";
 "Grid styles" = "أنماط الشبكة";
 "Hairline rule" = "خط رفيع جدًا";
+"Header pad" = "هامش الترويسة";
 "Headlines" = "العناوين";
 "Height" = "الارتفاع";
 "Hero + pairs" = "البطل + أزواج";
@@ -893,6 +896,7 @@
 "Light tint" = "لون خفيف";
 "Like" = "إعجاب";
 "Like beats any number of dislikes:" = "الإعجاب يتغلب على أي عدد من حالات عدم الإعجاب:";
+"Line space" = "تباعد الأسطر";
 "Linen" = "كتان";
 "List" = "قائمة";
 "List style" = "نمط القائمة";
@@ -945,6 +949,7 @@
 "Long reads for later" = "قراءات طويلة لوقت لاحق";
 "Longer articles worth setting time aside for" = "مقالات أطول تستحق تخصيص وقت لقراءتها";
 "Lookbook" = "دفتر الإطلالات";
+"Loose" = "متباعد";
 "Lower music while voice speaks" = "خفض مستوى الموسيقى أثناء التحدث";
 "Magazine" = "مجلة";
 "Magazine styles" = "أنماط المجلة";
@@ -1623,6 +1628,7 @@
 "Small Right" = "صغير إلى اليمين";
 "Small [text size]" = "صغير";
 "Smoked glass" = "زجاج مدخّن";
+"Snug" = "متقارب";
 "Soft" = "ناعم";
 "Soft tiles" = "بلاطات ناعمة";
 "Soft tint" = "لون خفيف";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "نص من الساعة الماضية";
 "Text from yesterday" = "نص من الأمس";
 "Text only" = "نص فقط";
+"Text size" = "حجم النص";
 "Text view" = "عرض نصي";
 "Text view conveniently extracts the story" = "يستخرج عرض النص القصة كاملةً بسهولة";
 "Texture" = "الملمس";

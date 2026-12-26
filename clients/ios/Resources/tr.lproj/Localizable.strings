@@ -483,6 +483,8 @@
 "Custom feed title" = "Özel akış başlığı";
 "Custom server" = "Özel sunucu";
 "Customize" = "Özelleştir";
+"Customize Header" = "Üst Bilgiyi Özelleştir";
+"Customize Story" = "Haberi Özelleştir";
 "Customize actions…" = "İşlemleri özelleştir…";
 "Customize auto-read by site or folder" = "Otomatik okuma ayarlarını siteye veya klasöre göre özelleştir";
 "Cycling" = "Bisiklet sürme";
@@ -756,6 +758,7 @@
 "Grid Height" = "Izgara yüksekliği";
 "Grid styles" = "Izgara stilleri";
 "Hairline rule" = "İnce çizgi";
+"Header pad" = "Üstbilgi boşluğu";
 "Headlines" = "Başlıklar";
 "Height" = "Yükseklik";
 "Hero + pairs" = "Öne çıkan + ikililer";
@@ -893,6 +896,7 @@
 "Light tint" = "Açık ton";
 "Like" = "Beğen";
 "Like beats any number of dislikes:" = "Bir beğeni, istediğiniz sayıda beğenmemenin önüne geçer:";
+"Line space" = "Satır aralığı";
 "Linen" = "Keten";
 "List" = "Liste";
 "List style" = "Liste stili";
@@ -945,6 +949,7 @@
 "Long reads for later" = "Daha sonra okunacak uzun yazılar";
 "Longer articles worth setting time aside for" = "Zaman ayırmaya değer uzun makaleler";
 "Lookbook" = "Görsel seçki";
+"Loose" = "Gevşek";
 "Lower music while voice speaks" = "Ses konuşurken müziğin sesini kıs";
 "Magazine" = "Dergi";
 "Magazine styles" = "Dergi stilleri";
@@ -1623,6 +1628,7 @@
 "Small Right" = "Sağda Küçük";
 "Small [text size]" = "Küçük";
 "Smoked glass" = "Füme cam";
+"Snug" = "Sıkı";
 "Soft" = "Yumuşak";
 "Soft tiles" = "Yumuşak döşemeler";
 "Soft tint" = "Yumuşak renk tonu";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "Son bir saatin metni";
 "Text from yesterday" = "Dünden kalan metin";
 "Text only" = "Yalnızca metin";
+"Text size" = "Metin boyutu";
 "Text view" = "Metin görünümü";
 "Text view conveniently extracts the story" = "Metin görünümü, haberin içeriğini kolayca ayıklar";
 "Texture" = "Doku";

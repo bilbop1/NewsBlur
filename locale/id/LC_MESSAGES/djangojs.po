@@ -3236,6 +3236,12 @@ msgstr "Ikon khusus"
 msgid "Customize"
 msgstr "Sesuaikan"
 
+msgid "Customize Header"
+msgstr "Sesuaikan Header"
+
+msgid "Customize Story"
+msgstr "Sesuaikan Artikel"
+
 msgid "Customize auto-read by site or folder"
 msgstr "Sesuaikan baca otomatis berdasarkan situs atau folder"
 
@@ -5137,6 +5143,9 @@ msgstr "Pratinjau gambar"
 
 msgid "Image prompt"
 msgstr "Prompt gambar"
+
+msgid "Image size"
+msgstr "Ukuran Gambar"
 
 msgid "Images"
 msgstr "Gambar"

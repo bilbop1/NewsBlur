@@ -483,6 +483,8 @@
 "Custom feed title" = "Título personalizado del feed";
 "Custom server" = "Servidor personalizado";
 "Customize" = "Personalizar";
+"Customize Header" = "Personalizar encabezado";
+"Customize Story" = "Personalizar artículo";
 "Customize actions…" = "Personalizar acciones…";
 "Customize auto-read by site or folder" = "Personaliza la lectura automática por sitio o carpeta";
 "Cycling" = "Ciclismo";
@@ -756,6 +758,7 @@
 "Grid Height" = "Altura de la cuadrícula";
 "Grid styles" = "Estilos de cuadrícula";
 "Hairline rule" = "Línea fina";
+"Header pad" = "Espaciado del encabezado";
 "Headlines" = "Titulares";
 "Height" = "Altura";
 "Hero + pairs" = "Destacado + pares";
@@ -893,6 +896,7 @@
 "Light tint" = "Tinte claro";
 "Like" = "Me gusta";
 "Like beats any number of dislikes:" = "Un «Me gusta» prevalece sobre cualquier cantidad de «No me gusta»:";
+"Line space" = "Espaciado entre líneas";
 "Linen" = "Lino";
 "List" = "Lista";
 "List style" = "Estilo de lista";
@@ -945,6 +949,7 @@
 "Long reads for later" = "Lecturas largas para más tarde";
 "Longer articles worth setting time aside for" = "Artículos más largos a los que merece la pena dedicar tiempo";
 "Lookbook" = "Lookbook";
+"Loose" = "Holgado";
 "Lower music while voice speaks" = "Bajar el volumen de la música mientras habla la voz";
 "Magazine" = "Revista";
 "Magazine styles" = "Estilos de revista";
@@ -1623,6 +1628,7 @@
 "Small Right" = "Pequeño a la derecha";
 "Small [text size]" = "Pequeño";
 "Smoked glass" = "Vidrio ahumado";
+"Snug" = "Ajustado";
 "Soft" = "Suave";
 "Soft tiles" = "Mosaicos suaves";
 "Soft tint" = "Tinte suave";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "Texto de la última hora";
 "Text from yesterday" = "Texto de ayer";
 "Text only" = "Solo texto";
+"Text size" = "Tamaño del texto";
 "Text view" = "Vista de texto";
 "Text view conveniently extracts the story" = "La vista de texto extrae cómodamente el artículo";
 "Texture" = "Textura";

@@ -3390,6 +3390,12 @@ msgstr "Свой значок"
 msgid "Customize"
 msgstr "Настроить"
 
+msgid "Customize Header"
+msgstr "Настроить заголовок"
+
+msgid "Customize Story"
+msgstr "Настроить статью"
+
 msgid "Customize auto-read by site or folder"
 msgstr "Настроить автопрочтение для сайта или папки"
 
@@ -5295,6 +5301,9 @@ msgstr "Предпросмотр изображения"
 
 msgid "Image prompt"
 msgstr "Запрос для изображения"
+
+msgid "Image size"
+msgstr "Размер изображения"
 
 msgid "Images"
 msgstr "Изображения"

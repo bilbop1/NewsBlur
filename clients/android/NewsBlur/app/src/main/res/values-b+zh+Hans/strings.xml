@@ -175,6 +175,13 @@
     <string name="reader_style_two_line_names">两行名称</string>
     <string name="reader_style_unread_dot">未读圆点</string>
     <string name="reader_style_larger_lede">加大导语</string>
+    <string name="reader_style_customize_header">自定义标题</string>
+    <string name="reader_style_customize_story">自定义文章</string>
+    <string name="reader_style_header_pad">标题间距</string>
+    <string name="reader_style_line_space">行距</string>
+    <string name="reader_style_snug">紧凑</string>
+    <string name="reader_style_normal">标准</string>
+    <string name="reader_style_loose">宽松</string>
     <string name="reader_style_sticky_bar">固定栏</string>
     <string name="reader_style_caps">大写字母</string>
     <string name="reader_style_width">宽度</string>

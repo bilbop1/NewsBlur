@@ -483,6 +483,8 @@
 "Custom feed title" = "Titolo feed personalizzato";
 "Custom server" = "Server personalizzato";
 "Customize" = "Personalizza";
+"Customize Header" = "Personalizza intestazione";
+"Customize Story" = "Personalizza articolo";
 "Customize actions…" = "Personalizza le azioni…";
 "Customize auto-read by site or folder" = "Personalizza la lettura automatica per sito o cartella";
 "Cycling" = "Ciclismo";
@@ -756,6 +758,7 @@
 "Grid Height" = "Altezza griglia";
 "Grid styles" = "Stili griglia";
 "Hairline rule" = "Linea sottile";
+"Header pad" = "Spaziatura intestazione";
 "Headlines" = "Titoli";
 "Height" = "Altezza";
 "Hero + pairs" = "In evidenza + coppie";
@@ -893,6 +896,7 @@
 "Light tint" = "Tinta leggera";
 "Like" = "Mi piace";
 "Like beats any number of dislikes:" = "Un Mi piace prevale su un numero qualsiasi di Non mi piace:";
+"Line space" = "Interlinea";
 "Linen" = "Lino";
 "List" = "Elenco";
 "List style" = "Stile elenco";
@@ -945,6 +949,7 @@
 "Long reads for later" = "Articoli lunghi da leggere più tardi";
 "Longer articles worth setting time aside for" = "Articoli più lunghi che meritano di essere letti con calma";
 "Lookbook" = "Lookbook";
+"Loose" = "Ampio";
 "Lower music while voice speaks" = "Abbassa il volume della musica mentre la voce parla";
 "Magazine" = "Rivista";
 "Magazine styles" = "Stili rivista";
@@ -1623,6 +1628,7 @@
 "Small Right" = "Piccola a destra";
 "Small [text size]" = "Piccolo";
 "Smoked glass" = "Vetro fumé";
+"Snug" = "Compatto";
 "Soft" = "Morbido";
 "Soft tiles" = "Riquadri morbidi";
 "Soft tint" = "Tinta tenue";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "Testo dell’ultima ora";
 "Text from yesterday" = "Testo di ieri";
 "Text only" = "Solo testo";
+"Text size" = "Dimensione testo";
 "Text view" = "Visualizzazione testo";
 "Text view conveniently extracts the story" = "La vista Testo estrae comodamente il contenuto dell'articolo";
 "Texture" = "Texture";

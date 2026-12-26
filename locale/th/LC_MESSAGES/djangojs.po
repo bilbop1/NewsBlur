@@ -3079,6 +3079,12 @@ msgstr "ไอคอนกำหนดเอง"
 msgid "Customize"
 msgstr "ปรับแต่ง"
 
+msgid "Customize Header"
+msgstr "ปรับแต่งส่วนหัว"
+
+msgid "Customize Story"
+msgstr "ปรับแต่งบทความ"
+
 msgid "Customize auto-read by site or folder"
 msgstr "ปรับแต่งการทำเครื่องหมายว่าอ่านอัตโนมัติตามเว็บไซต์หรือโฟลเดอร์"
 
@@ -4953,6 +4959,9 @@ msgstr "ตัวอย่างรูปภาพ"
 
 msgid "Image prompt"
 msgstr "พรอมต์รูปภาพ"
+
+msgid "Image size"
+msgstr "ขนาดรูปภาพ"
 
 msgid "Images"
 msgstr "รูปภาพ"

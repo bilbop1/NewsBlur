@@ -175,6 +175,13 @@
     <string name="reader_style_two_line_names">שמות בשתי שורות</string>
     <string name="reader_style_unread_dot">נקודה לציון כתבות שלא נקראו</string>
     <string name="reader_style_larger_lede">פתיח גדול יותר</string>
+    <string name="reader_style_customize_header">התאמה אישית של הכותרת</string>
+    <string name="reader_style_customize_story">התאמה אישית של כתבה</string>
+    <string name="reader_style_header_pad">מרווח פנימי בכותרת</string>
+    <string name="reader_style_line_space">ריווח בין שורות</string>
+    <string name="reader_style_snug">צפוף</string>
+    <string name="reader_style_normal">רגיל</string>
+    <string name="reader_style_loose">מרווח</string>
     <string name="reader_style_sticky_bar">סרגל דביק</string>
     <string name="reader_style_caps">אותיות רישיות</string>
     <string name="reader_style_width">רוחב</string>

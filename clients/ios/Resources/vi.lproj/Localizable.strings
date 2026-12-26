@@ -483,6 +483,8 @@
 "Custom feed title" = "Tiêu đề nguồn cấp tùy chỉnh";
 "Custom server" = "Máy chủ tùy chỉnh";
 "Customize" = "Tùy chỉnh";
+"Customize Header" = "Tùy chỉnh tiêu đề";
+"Customize Story" = "Tùy chỉnh bài viết";
 "Customize actions…" = "Tùy chỉnh thao tác…";
 "Customize auto-read by site or folder" = "Tùy chỉnh chế độ tự động đánh dấu đã đọc theo trang hoặc thư mục";
 "Cycling" = "Đạp xe";
@@ -756,6 +758,7 @@
 "Grid Height" = "Chiều cao lưới";
 "Grid styles" = "Kiểu lưới";
 "Hairline rule" = "Đường kẻ mảnh";
+"Header pad" = "Khoảng đệm tiêu đề";
 "Headlines" = "Tiêu đề";
 "Height" = "Chiều cao";
 "Hero + pairs" = "Bài nổi bật + các cặp";
@@ -893,6 +896,7 @@
 "Light tint" = "Màu phủ nhạt";
 "Like" = "Thích";
 "Like beats any number of dislikes:" = "Một lượt thích có giá trị hơn bất kỳ số lượt không thích nào:";
+"Line space" = "Khoảng cách dòng";
 "Linen" = "Vải lanh";
 "List" = "Danh sách";
 "List style" = "Kiểu danh sách";
@@ -945,6 +949,7 @@
 "Long reads for later" = "Bài đọc dài để xem sau";
 "Longer articles worth setting time aside for" = "Bài viết dài đáng dành thời gian đọc";
 "Lookbook" = "Lookbook";
+"Loose" = "Thoáng";
 "Lower music while voice speaks" = "Giảm âm lượng nhạc khi giọng nói phát";
 "Magazine" = "Tạp chí";
 "Magazine styles" = "Kiểu tạp chí";
@@ -1623,6 +1628,7 @@
 "Small Right" = "Nhỏ bên phải";
 "Small [text size]" = "Nhỏ";
 "Smoked glass" = "Kính khói";
+"Snug" = "Gọn";
 "Soft" = "Mềm";
 "Soft tiles" = "Ô vuông mềm mại";
 "Soft tint" = "Tông màu nhạt";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "Văn bản trong giờ qua";
 "Text from yesterday" = "Văn bản từ hôm qua";
 "Text only" = "Chỉ văn bản";
+"Text size" = "Cỡ chữ";
 "Text view" = "Chế độ xem văn bản";
 "Text view conveniently extracts the story" = "Chế độ xem Văn bản trích xuất nội dung bài viết một cách tiện lợi";
 "Texture" = "Kết cấu";

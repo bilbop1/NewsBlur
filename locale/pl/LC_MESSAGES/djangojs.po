@@ -3377,6 +3377,12 @@ msgstr "Własna ikona"
 msgid "Customize"
 msgstr "Dostosuj"
 
+msgid "Customize Header"
+msgstr "Dostosuj nagłówek"
+
+msgid "Customize Story"
+msgstr "Dostosuj artykuł"
+
 msgid "Customize auto-read by site or folder"
 msgstr "Dostosuj automatyczne oznaczanie jako przeczytane dla witryny lub folderu"
 
@@ -5295,6 +5301,9 @@ msgstr "Podgląd obrazu"
 
 msgid "Image prompt"
 msgstr "Opis obrazu"
+
+msgid "Image size"
+msgstr "Rozmiar obrazu"
 
 msgid "Images"
 msgstr "Obrazy"

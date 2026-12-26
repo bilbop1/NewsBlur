@@ -483,6 +483,8 @@
 "Custom feed title" = "自訂訂閱來源標題";
 "Custom server" = "自訂伺服器";
 "Customize" = "自訂";
+"Customize Header" = "自訂標題";
+"Customize Story" = "自訂文章";
 "Customize actions…" = "自訂操作…";
 "Customize auto-read by site or folder" = "依網站或資料夾自訂自動標記為已讀";
 "Cycling" = "騎自行車";
@@ -756,6 +758,7 @@
 "Grid Height" = "格狀檢視高度";
 "Grid styles" = "格狀樣式";
 "Hairline rule" = "細線";
+"Header pad" = "標題內距";
 "Headlines" = "標題";
 "Height" = "高度";
 "Hero + pairs" = "主圖＋成對項目";
@@ -893,6 +896,7 @@
 "Light tint" = "淺色調";
 "Like" = "喜歡";
 "Like beats any number of dislikes:" = "「喜歡」勝過任意數量的「不喜歡」：";
+"Line space" = "行距";
 "Linen" = "亞麻布";
 "List" = "清單";
 "List style" = "清單樣式";
@@ -945,6 +949,7 @@
 "Long reads for later" = "留待稍後閱讀的長篇文章";
 "Longer articles worth setting time aside for" = "值得預留時間閱讀的長篇文章";
 "Lookbook" = "Lookbook";
+"Loose" = "寬鬆";
 "Lower music while voice speaks" = "語音播放時降低音樂音量";
 "Magazine" = "雜誌";
 "Magazine styles" = "雜誌樣式";
@@ -1623,6 +1628,7 @@
 "Small Right" = "小型靠右";
 "Small [text size]" = "小";
 "Smoked glass" = "煙燻玻璃";
+"Snug" = "緊湊";
 "Soft" = "柔和";
 "Soft tiles" = "柔和方塊";
 "Soft tint" = "柔和色調";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "過去一小時的文字";
 "Text from yesterday" = "昨天的文字";
 "Text only" = "純文字";
+"Text size" = "文字大小";
 "Text view" = "文字檢視";
 "Text view conveniently extracts the story" = "文字檢視會方便地擷取文章內容";
 "Texture" = "紋理";

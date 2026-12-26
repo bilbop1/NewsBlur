@@ -175,6 +175,13 @@
     <string name="reader_style_two_line_names">Tên hai dòng</string>
     <string name="reader_style_unread_dot">Dấu chấm chưa đọc</string>
     <string name="reader_style_larger_lede">Phần mở đầu lớn hơn</string>
+    <string name="reader_style_customize_header">Tùy chỉnh tiêu đề</string>
+    <string name="reader_style_customize_story">Tùy chỉnh bài viết</string>
+    <string name="reader_style_header_pad">Đệm đầu trang</string>
+    <string name="reader_style_line_space">Khoảng cách dòng</string>
+    <string name="reader_style_snug">Gọn</string>
+    <string name="reader_style_normal">Bình thường</string>
+    <string name="reader_style_loose">Thoáng</string>
     <string name="reader_style_sticky_bar">Thanh cố định</string>
     <string name="reader_style_caps">Chữ hoa</string>
     <string name="reader_style_width">Chiều rộng</string>

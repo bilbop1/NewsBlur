@@ -175,6 +175,13 @@
     <string name="reader_style_two_line_names">Zweizeilige Namen</string>
     <string name="reader_style_unread_dot">Ungelesen-Punkt</string>
     <string name="reader_style_larger_lede">Größerer Vorspann</string>
+    <string name="reader_style_customize_header">Kopfbereich anpassen</string>
+    <string name="reader_style_customize_story">Artikel anpassen</string>
+    <string name="reader_style_header_pad">Abstand im Kopfbereich</string>
+    <string name="reader_style_line_space">Zeilenabstand</string>
+    <string name="reader_style_snug">Kompakt</string>
+    <string name="reader_style_normal">Normal</string>
+    <string name="reader_style_loose">Locker</string>
     <string name="reader_style_sticky_bar">Fixierte Leiste</string>
     <string name="reader_style_caps">Großbuchstaben</string>
     <string name="reader_style_width">Breite</string>

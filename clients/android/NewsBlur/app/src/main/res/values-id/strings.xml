@@ -175,6 +175,13 @@
     <string name="reader_style_two_line_names">Nama dua baris</string>
     <string name="reader_style_unread_dot">Titik artikel belum dibaca</string>
     <string name="reader_style_larger_lede">Teks pembuka lebih besar</string>
+    <string name="reader_style_customize_header">Sesuaikan Header</string>
+    <string name="reader_style_customize_story">Sesuaikan Artikel</string>
+    <string name="reader_style_header_pad">Jarak Header</string>
+    <string name="reader_style_line_space">Jarak Baris</string>
+    <string name="reader_style_snug">Rapat</string>
+    <string name="reader_style_normal">Normal</string>
+    <string name="reader_style_loose">Renggang</string>
     <string name="reader_style_sticky_bar">Bilah tetap</string>
     <string name="reader_style_caps">Huruf kapital</string>
     <string name="reader_style_width">Lebar</string>

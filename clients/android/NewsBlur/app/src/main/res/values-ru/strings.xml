@@ -175,6 +175,13 @@
     <string name="reader_style_two_line_names">Названия в две строки</string>
     <string name="reader_style_unread_dot">Точка непрочитанной статьи</string>
     <string name="reader_style_larger_lede">Более крупный лид</string>
+    <string name="reader_style_customize_header">Настроить заголовок</string>
+    <string name="reader_style_customize_story">Настроить статью</string>
+    <string name="reader_style_header_pad">Отступ заголовка</string>
+    <string name="reader_style_line_space">Межстрочный интервал</string>
+    <string name="reader_style_snug">Компактный</string>
+    <string name="reader_style_normal">Обычный</string>
+    <string name="reader_style_loose">Свободный</string>
     <string name="reader_style_sticky_bar">Закреплённая панель</string>
     <string name="reader_style_caps">Заглавные буквы</string>
     <string name="reader_style_width">Ширина</string>

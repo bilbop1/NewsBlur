@@ -483,6 +483,8 @@
 "Custom feed title" = "Своё название ленты";
 "Custom server" = "Пользовательский сервер";
 "Customize" = "Настроить";
+"Customize Header" = "Настроить заголовок";
+"Customize Story" = "Настроить статью";
 "Customize actions…" = "Настроить действия…";
 "Customize auto-read by site or folder" = "Настроить автоматическую отметку прочитанного для сайта или папки";
 "Cycling" = "Велоспорт";
@@ -756,6 +758,7 @@
 "Grid Height" = "Высота сетки";
 "Grid styles" = "Стили сетки";
 "Hairline rule" = "Тонкая линия";
+"Header pad" = "Отступ заголовка";
 "Headlines" = "Заголовки";
 "Height" = "Высота";
 "Hero + pairs" = "Обложка и пары";
@@ -893,6 +896,7 @@
 "Light tint" = "Лёгкий оттенок";
 "Like" = "Нравится";
 "Like beats any number of dislikes:" = "Одна отметка «нравится» перевешивает любое количество отметок «не нравится»:";
+"Line space" = "Межстрочный интервал";
 "Linen" = "Лён";
 "List" = "Список";
 "List style" = "Стиль списка";
@@ -945,6 +949,7 @@
 "Long reads for later" = "Длинные статьи на потом";
 "Longer articles worth setting time aside for" = "Длинные статьи, на которые стоит выделить время";
 "Lookbook" = "Лукбук";
+"Loose" = "Свободный";
 "Lower music while voice speaks" = "Уменьшать громкость музыки, когда звучит голос";
 "Magazine" = "Журнал";
 "Magazine styles" = "Стили журнала";
@@ -1623,6 +1628,7 @@
 "Small Right" = "Маленький справа";
 "Small [text size]" = "Мелкий";
 "Smoked glass" = "Дымчатое стекло";
+"Snug" = "Компактный";
 "Soft" = "Мягкий";
 "Soft tiles" = "Мягкие плитки";
 "Soft tint" = "Мягкий оттенок";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "Текст за последний час";
 "Text from yesterday" = "Текст за вчера";
 "Text only" = "Только текст";
+"Text size" = "Размер текста";
 "Text view" = "Текстовый вид";
 "Text view conveniently extracts the story" = "Вид «Текст» удобно извлекает текст статьи";
 "Texture" = "Текстура";

@@ -483,6 +483,8 @@
 "Custom feed title" = "कस्टम फ़ीड शीर्षक";
 "Custom server" = "कस्टम सर्वर";
 "Customize" = "अनुकूलित करें";
+"Customize Header" = "शीर्षलेख को अनुकूलित करें";
+"Customize Story" = "लेख को अनुकूलित करें";
 "Customize actions…" = "कार्रवाइयाँ अनुकूलित करें…";
 "Customize auto-read by site or folder" = "साइट या फ़ोल्डर के अनुसार स्वतः-पढ़ने की सुविधा अनुकूलित करें";
 "Cycling" = "साइकिल चलाना";
@@ -756,6 +758,7 @@
 "Grid Height" = "ग्रिड की ऊँचाई";
 "Grid styles" = "ग्रिड शैलियाँ";
 "Hairline rule" = "बारीक रेखा";
+"Header pad" = "शीर्षलेख का पैडिंग";
 "Headlines" = "शीर्षक";
 "Height" = "ऊँचाई";
 "Hero + pairs" = "मुख्य लेख + जोड़ियाँ";
@@ -893,6 +896,7 @@
 "Light tint" = "हल्का रंग";
 "Like" = "पसंद करें";
 "Like beats any number of dislikes:" = "एक पसंद कितनी भी नापसंद पर भारी पड़ती है:";
+"Line space" = "पंक्ति-अंतराल";
 "Linen" = "लिनन";
 "List" = "सूची";
 "List style" = "सूची शैली";
@@ -945,6 +949,7 @@
 "Long reads for later" = "बाद में पढ़ने के लिए लंबे लेख";
 "Longer articles worth setting time aside for" = "लंबे लेख, जिन्हें पढ़ने के लिए समय निकालना सार्थक है";
 "Lookbook" = "लुकबुक";
+"Loose" = "ढीला";
 "Lower music while voice speaks" = "आवाज़ बोलते समय संगीत धीमा करें";
 "Magazine" = "पत्रिका";
 "Magazine styles" = "पत्रिका शैलियाँ";
@@ -1623,6 +1628,7 @@
 "Small Right" = "छोटा दायाँ";
 "Small [text size]" = "छोटा";
 "Smoked glass" = "धुएँ जैसा काँच";
+"Snug" = "कसा हुआ";
 "Soft" = "नरम";
 "Soft tiles" = "नरम टाइलें";
 "Soft tint" = "हल्का रंग";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "पिछले घंटे का टेक्स्ट";
 "Text from yesterday" = "कल का टेक्स्ट";
 "Text only" = "केवल टेक्स्ट";
+"Text size" = "पाठ का आकार";
 "Text view" = "पाठ दृश्य";
 "Text view conveniently extracts the story" = "टेक्स्ट दृश्य लेख को सुविधाजनक रूप से निकालता है";
 "Texture" = "बनावट";

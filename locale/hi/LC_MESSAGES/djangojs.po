@@ -3226,6 +3226,12 @@ msgstr "कस्टम आइकन"
 msgid "Customize"
 msgstr "अनुकूलित करें"
 
+msgid "Customize Header"
+msgstr "शीर्षलेख को अनुकूलित करें"
+
+msgid "Customize Story"
+msgstr "लेख को अनुकूलित करें"
+
 msgid "Customize auto-read by site or folder"
 msgstr "साइट या फ़ोल्डर के अनुसार ऑटो-रीड कस्टमाइज़ करें"
 
@@ -5118,6 +5124,9 @@ msgstr "छवि पूर्वावलोकन"
 
 msgid "Image prompt"
 msgstr "छवि प्रॉम्प्ट"
+
+msgid "Image size"
+msgstr "छवि का आकार"
 
 msgid "Images"
 msgstr "छवियाँ"

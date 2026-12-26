@@ -175,6 +175,13 @@
     <string name="reader_style_two_line_names">Namen op twee regels</string>
     <string name="reader_style_unread_dot">Punt voor ongelezen artikelen</string>
     <string name="reader_style_larger_lede">Grotere intro</string>
+    <string name="reader_style_customize_header">Kop aanpassen</string>
+    <string name="reader_style_customize_story">Artikel aanpassen</string>
+    <string name="reader_style_header_pad">Ruimte rond koptekst</string>
+    <string name="reader_style_line_space">Regelafstand</string>
+    <string name="reader_style_snug">Compact</string>
+    <string name="reader_style_normal">Normaal</string>
+    <string name="reader_style_loose">Ruim</string>
     <string name="reader_style_sticky_bar">Vastgezette balk</string>
     <string name="reader_style_caps">Hoofdletters</string>
     <string name="reader_style_width">Breedte</string>

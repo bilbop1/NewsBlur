@@ -483,6 +483,8 @@
 "Custom feed title" = "カスタムフィード名";
 "Custom server" = "カスタムサーバー";
 "Customize" = "カスタマイズ";
+"Customize Header" = "ヘッダーをカスタマイズ";
+"Customize Story" = "記事をカスタマイズ";
 "Customize actions…" = "操作をカスタマイズ…";
 "Customize auto-read by site or folder" = "サイトまたはフォルダーごとに自動既読をカスタマイズ";
 "Cycling" = "サイクリング";
@@ -756,6 +758,7 @@
 "Grid Height" = "グリッドの高さ";
 "Grid styles" = "グリッドスタイル";
 "Hairline rule" = "極細の罫線";
+"Header pad" = "ヘッダーの余白";
 "Headlines" = "見出し";
 "Height" = "高さ";
 "Hero + pairs" = "ヒーロー＋ペア";
@@ -893,6 +896,7 @@
 "Light tint" = "薄い色合い";
 "Like" = "いいね";
 "Like beats any number of dislikes:" = "「いいね」は「低評価」がいくつあっても優先されます：";
+"Line space" = "行間";
 "Linen" = "リネン";
 "List" = "リスト";
 "List style" = "リストのスタイル";
@@ -945,6 +949,7 @@
 "Long reads for later" = "あとで読む長文記事";
 "Longer articles worth setting time aside for" = "時間を取って読む価値のある長い記事";
 "Lookbook" = "ルックブック";
+"Loose" = "広め";
 "Lower music while voice speaks" = "音声の再生中は音楽の音量を下げる";
 "Magazine" = "マガジン";
 "Magazine styles" = "雑誌風のスタイル";
@@ -1623,6 +1628,7 @@
 "Small Right" = "右・小";
 "Small [text size]" = "小";
 "Smoked glass" = "スモークガラス";
+"Snug" = "狭め";
 "Soft" = "ソフト";
 "Soft tiles" = "ソフトタイル";
 "Soft tint" = "淡い色合い";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "過去1時間のテキスト";
 "Text from yesterday" = "昨日のテキスト";
 "Text only" = "テキストのみ";
+"Text size" = "文字サイズ";
 "Text view" = "テキスト表示";
 "Text view conveniently extracts the story" = "テキスト表示では記事の本文を手軽に抽出できます";
 "Texture" = "テクスチャ";

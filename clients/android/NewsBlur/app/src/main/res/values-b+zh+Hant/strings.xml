@@ -175,6 +175,13 @@
     <string name="reader_style_two_line_names">兩行名稱</string>
     <string name="reader_style_unread_dot">未讀圓點</string>
     <string name="reader_style_larger_lede">較大的導讀文字</string>
+    <string name="reader_style_customize_header">自訂標題列</string>
+    <string name="reader_style_customize_story">自訂文章</string>
+    <string name="reader_style_header_pad">標題內距</string>
+    <string name="reader_style_line_space">行距</string>
+    <string name="reader_style_snug">緊湊</string>
+    <string name="reader_style_normal">一般</string>
+    <string name="reader_style_loose">寬鬆</string>
     <string name="reader_style_sticky_bar">固定列</string>
     <string name="reader_style_caps">大寫字母</string>
     <string name="reader_style_width">寬度</string>

@@ -175,6 +175,13 @@
     <string name="reader_style_two_line_names">Назви у два рядки</string>
     <string name="reader_style_unread_dot">Крапка біля непрочитаного</string>
     <string name="reader_style_larger_lede">Збільшений вступ</string>
+    <string name="reader_style_customize_header">Налаштувати заголовок</string>
+    <string name="reader_style_customize_story">Налаштувати статтю</string>
+    <string name="reader_style_header_pad">Відступ заголовка</string>
+    <string name="reader_style_line_space">Міжрядковий інтервал</string>
+    <string name="reader_style_snug">Компактний</string>
+    <string name="reader_style_normal">Звичайний</string>
+    <string name="reader_style_loose">Вільний</string>
     <string name="reader_style_sticky_bar">Закріплена панель</string>
     <string name="reader_style_caps">Великі літери</string>
     <string name="reader_style_width">Ширина</string>

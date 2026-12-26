@@ -483,6 +483,8 @@
 "Custom feed title" = "Власна назва стрічки";
 "Custom server" = "Власний сервер";
 "Customize" = "Налаштувати";
+"Customize Header" = "Налаштувати заголовок";
+"Customize Story" = "Налаштувати статтю";
 "Customize actions…" = "Налаштувати дії…";
 "Customize auto-read by site or folder" = "Налаштувати автоматичне позначення прочитаним для сайтів або папок";
 "Cycling" = "Велоспорт";
@@ -756,6 +758,7 @@
 "Grid Height" = "Висота сітки";
 "Grid styles" = "Стилі сітки";
 "Hairline rule" = "Тонка лінія";
+"Header pad" = "Відступ заголовка";
 "Headlines" = "Заголовки";
 "Height" = "Висота";
 "Hero + pairs" = "Герой + пари";
@@ -893,6 +896,7 @@
 "Light tint" = "Легке тонування";
 "Like" = "Подобається";
 "Like beats any number of dislikes:" = "Одне «Подобається» переважає будь-яку кількість «Не подобається»:";
+"Line space" = "Міжрядковий інтервал";
 "Linen" = "Льон";
 "List" = "Список";
 "List style" = "Стиль списку";
@@ -945,6 +949,7 @@
 "Long reads for later" = "Довгі статті на потім";
 "Longer articles worth setting time aside for" = "Довші статті, на які варто виділити час";
 "Lookbook" = "Добірка образів";
+"Loose" = "Вільний";
 "Lower music while voice speaks" = "Зменшувати гучність музики під час озвучення";
 "Magazine" = "Журнальний";
 "Magazine styles" = "Стилі журналу";
@@ -1623,6 +1628,7 @@
 "Small Right" = "Маленький праворуч";
 "Small [text size]" = "Малий";
 "Smoked glass" = "Димчасте скло";
+"Snug" = "Компактний";
 "Soft" = "М’який";
 "Soft tiles" = "М’які плитки";
 "Soft tint" = "М’який відтінок";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "Текст за останню годину";
 "Text from yesterday" = "Текст за вчора";
 "Text only" = "Лише текст";
+"Text size" = "Розмір тексту";
 "Text view" = "Текстовий вигляд";
 "Text view conveniently extracts the story" = "Режим перегляду тексту зручно витягує текст статті";
 "Texture" = "Текстура";

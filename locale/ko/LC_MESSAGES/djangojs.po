@@ -3047,6 +3047,12 @@ msgstr "사용자 지정 아이콘"
 msgid "Customize"
 msgstr "맞춤 설정"
 
+msgid "Customize Header"
+msgstr "헤더 사용자 지정"
+
+msgid "Customize Story"
+msgstr "스토리 사용자 지정"
+
 msgid "Customize auto-read by site or folder"
 msgstr "사이트 또는 폴더별 자동 읽기 설정"
 
@@ -4901,6 +4907,9 @@ msgstr "이미지 미리보기"
 
 msgid "Image prompt"
 msgstr "이미지 프롬프트"
+
+msgid "Image size"
+msgstr "이미지 크기"
 
 msgid "Images"
 msgstr "이미지"

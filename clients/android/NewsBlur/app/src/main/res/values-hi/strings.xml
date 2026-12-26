@@ -175,6 +175,13 @@
     <string name="reader_style_two_line_names">दो-पंक्ति वाले नाम</string>
     <string name="reader_style_unread_dot">अपठित बिंदु</string>
     <string name="reader_style_larger_lede">बड़ा शुरुआती अंश</string>
+    <string name="reader_style_customize_header">शीर्षलेख को अनुकूलित करें</string>
+    <string name="reader_style_customize_story">लेख को अनुकूलित करें</string>
+    <string name="reader_style_header_pad">शीर्षलेख का पैडिंग</string>
+    <string name="reader_style_line_space">पंक्ति-अंतराल</string>
+    <string name="reader_style_snug">कसा हुआ</string>
+    <string name="reader_style_normal">सामान्य</string>
+    <string name="reader_style_loose">ढीला</string>
     <string name="reader_style_sticky_bar">स्टिकी बार</string>
     <string name="reader_style_caps">कैप्स</string>
     <string name="reader_style_width">चौड़ाई</string>

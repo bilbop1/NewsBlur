@@ -483,6 +483,8 @@
 "Custom feed title" = "ชื่อฟีดที่กำหนดเอง";
 "Custom server" = "เซิร์ฟเวอร์กำหนดเอง";
 "Customize" = "ปรับแต่ง";
+"Customize Header" = "ปรับแต่งส่วนหัว";
+"Customize Story" = "ปรับแต่งบทความ";
 "Customize actions…" = "ปรับแต่งการดำเนินการ…";
 "Customize auto-read by site or folder" = "ปรับแต่งการทำเครื่องหมายว่าอ่านอัตโนมัติตามเว็บไซต์หรือโฟลเดอร์";
 "Cycling" = "การปั่นจักรยาน";
@@ -756,6 +758,7 @@
 "Grid Height" = "ความสูงของตาราง";
 "Grid styles" = "รูปแบบตาราง";
 "Hairline rule" = "เส้นคั่นบาง";
+"Header pad" = "ระยะห่างส่วนหัว";
 "Headlines" = "พาดหัวข่าว";
 "Height" = "ความสูง";
 "Hero + pairs" = "ภาพเด่น + ภาพคู่";
@@ -893,6 +896,7 @@
 "Light tint" = "สีอ่อน";
 "Like" = "ชอบ";
 "Like beats any number of dislikes:" = "การกดถูกใจมีน้ำหนักมากกว่าการกดไม่ถูกใจจำนวนเท่าใดก็ได้:";
+"Line space" = "ระยะห่างระหว่างบรรทัด";
 "Linen" = "ผ้าลินิน";
 "List" = "รายการ";
 "List style" = "รูปแบบรายการ";
@@ -945,6 +949,7 @@
 "Long reads for later" = "บทความยาวไว้อ่านทีหลัง";
 "Longer articles worth setting time aside for" = "บทความยาวที่ควรหาเวลาอ่าน";
 "Lookbook" = "Lookbook";
+"Loose" = "เว้นห่าง";
 "Lower music while voice speaks" = "ลดเสียงเพลงขณะเสียงพูด";
 "Magazine" = "นิตยสาร";
 "Magazine styles" = "สไตล์นิตยสาร";
@@ -1623,6 +1628,7 @@
 "Small Right" = "ขนาดเล็กด้านขวา";
 "Small [text size]" = "เล็ก";
 "Smoked glass" = "กระจกสีชา";
+"Snug" = "กระชับ";
 "Soft" = "นุ่มนวล";
 "Soft tiles" = "ไทล์นุ่ม";
 "Soft tint" = "โทนอ่อน";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "ข้อความจากชั่วโมงที่ผ่านมา";
 "Text from yesterday" = "ข้อความจากเมื่อวาน";
 "Text only" = "ข้อความเท่านั้น";
+"Text size" = "ขนาดตัวอักษร";
 "Text view" = "มุมมองข้อความ";
 "Text view conveniently extracts the story" = "มุมมองข้อความช่วยดึงเนื้อหาบทความออกมา";
 "Texture" = "พื้นผิว";

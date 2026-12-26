@@ -3101,6 +3101,12 @@ msgstr "Özel simge"
 msgid "Customize"
 msgstr "Özelleştir"
 
+msgid "Customize Header"
+msgstr "Üstbilgiyi Özelleştir"
+
+msgid "Customize Story"
+msgstr "Haberi Özelleştir"
+
 msgid "Customize auto-read by site or folder"
 msgstr "Otomatik okumayı siteye veya klasöre göre özelleştirin"
 
@@ -4993,6 +4999,9 @@ msgstr "Görsel önizlemesi"
 
 msgid "Image prompt"
 msgstr "Görsel istemi"
+
+msgid "Image size"
+msgstr "Görsel boyutu"
 
 msgid "Images"
 msgstr "Görseller"

@@ -175,6 +175,13 @@
     <string name="reader_style_two_line_names">2行の名前</string>
     <string name="reader_style_unread_dot">未読ドット</string>
     <string name="reader_style_larger_lede">リード文を大きく表示</string>
+    <string name="reader_style_customize_header">ヘッダーをカスタマイズ</string>
+    <string name="reader_style_customize_story">記事をカスタマイズ</string>
+    <string name="reader_style_header_pad">ヘッダーの余白</string>
+    <string name="reader_style_line_space">行間</string>
+    <string name="reader_style_snug">狭め</string>
+    <string name="reader_style_normal">標準</string>
+    <string name="reader_style_loose">広め</string>
     <string name="reader_style_sticky_bar">固定バー</string>
     <string name="reader_style_caps">大文字</string>
     <string name="reader_style_width">幅</string>

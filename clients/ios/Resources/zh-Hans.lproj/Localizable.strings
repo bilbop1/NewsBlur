@@ -483,6 +483,8 @@
 "Custom feed title" = "自定义订阅源标题";
 "Custom server" = "自定义服务器";
 "Customize" = "自定义";
+"Customize Header" = "自定义标题";
+"Customize Story" = "自定义文章";
 "Customize actions…" = "自定义操作…";
 "Customize auto-read by site or folder" = "按网站或文件夹自定义自动标记为已读";
 "Cycling" = "骑行";
@@ -756,6 +758,7 @@
 "Grid Height" = "网格高度";
 "Grid styles" = "网格样式";
 "Hairline rule" = "细线分隔线";
+"Header pad" = "标题间距";
 "Headlines" = "标题";
 "Height" = "高度";
 "Hero + pairs" = "主图 + 成对布局";
@@ -893,6 +896,7 @@
 "Light tint" = "浅色调";
 "Like" = "喜欢";
 "Like beats any number of dislikes:" = "一次“喜欢”胜过任意数量的“不喜欢”：";
+"Line space" = "行距";
 "Linen" = "亚麻布";
 "List" = "列表";
 "List style" = "列表样式";
@@ -945,6 +949,7 @@
 "Long reads for later" = "稍后阅读的长文";
 "Longer articles worth setting time aside for" = "值得专门花时间阅读的长篇文章";
 "Lookbook" = "灵感画册";
+"Loose" = "宽松";
 "Lower music while voice speaks" = "语音播放时降低音乐音量";
 "Magazine" = "杂志";
 "Magazine styles" = "杂志样式";
@@ -1623,6 +1628,7 @@
 "Small Right" = "右侧小图";
 "Small [text size]" = "小";
 "Smoked glass" = "烟熏玻璃";
+"Snug" = "紧凑";
 "Soft" = "柔和";
 "Soft tiles" = "柔和瓷砖";
 "Soft tint" = "柔和色调";
@@ -1797,6 +1803,7 @@
 "Text from last hour" = "过去一小时的文本";
 "Text from yesterday" = "昨天的文本";
 "Text only" = "纯文本";
+"Text size" = "文字大小";
 "Text view" = "文本视图";
 "Text view conveniently extracts the story" = "文本视图可便捷地提取文章内容";
 "Texture" = "纹理";
